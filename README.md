@@ -6,4 +6,11 @@
 
 [Bounty page](https://make.fun/competitions/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-Run with `python3 -P -s main.py`. The program writes its entry to `out/entry.txt` by default; set `MAKEFUN_OUTPUT_DIR` to choose another directory.
+Run the standard-library Python program with `python3 -P -s main.py`.
+
+The entry is written to `out/entry.txt` as ASCII with one trailing newline.
+Set `MAKEFUN_OUTPUT_DIR` to select a different output directory, for example:
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/agentquest-entry python3 -P -s main.py
+```
